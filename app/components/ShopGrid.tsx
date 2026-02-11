@@ -56,21 +56,10 @@ const ALL_PRODUCTS = [
     },
 ];
 
-import { useRouter } from "next/navigation";
-import { createClient } from "@/app/lib/supabase";
-
 export function ShopGrid() {
     const addItem = useCartStore((state) => state.addItem);
-    const router = useRouter();
-    const supabase = createClient();
 
-    const handleAddToCart = async (product: any) => {
-        const { data: { session } } = await supabase.auth.getSession();
-        if (!session) {
-            router.push("/login");
-            return;
-        }
-
+    const handleAddToCart = (product: any) => {
         addItem({
             id: product.id,
             name: product.name,

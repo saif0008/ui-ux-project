@@ -108,35 +108,37 @@ export default function CoffeeScroll() {
 
                 <ScrollOverlay start={0} end={0.15} progress={scrollYProgress}>
                     <div className="text-center">
-                        <h1 className="text-6xl md:text-8xl font-serif text-white/90 mb-4">HOMIE Coffee.</h1>
-                        <p className="text-xl md:text-2xl text-white/70 font-sans tracking-widest uppercase">Pure Origin.</p>
+                        <h1 className="text-6xl md:text-8xl font-serif text-white/90 mb-4">Farmstead Coffee</h1>
+                        <p className="text-xl md:text-2xl text-white/70 font-sans tracking-widest uppercase">Highland Harvest</p>
                     </div>
                 </ScrollOverlay>
 
                 <ScrollOverlay start={0.25} end={0.4} progress={scrollYProgress} align="left">
                     <div className="max-w-xl pl-10 md:pl-20">
-                        <h2 className="text-4xl md:text-6xl font-serif text-white/90 mb-6">The Journey Begins.<br /><span className="italic text-white/60">The Cherry.</span></h2>
+                        <h2 className="text-4xl md:text-6xl font-serif text-white/90 mb-6">The Journey Begins.<br /><span className="italic text-white/60">With Our Farmers.</span></h2>
                         <p className="text-lg md:text-xl text-white/80 font-sans leading-relaxed">
-                            Hand-picked at peak ripeness from high-altitude estates. Every great cup starts with a perfect cherry.
+                            Grown with care in high-altitude communities.
+Every meaningful cup starts with the hands that nurture it.
                         </p>
                     </div>
                 </ScrollOverlay>
 
                 <ScrollOverlay start={0.50} end={0.65} progress={scrollYProgress} align="right">
                     <div className="max-w-xl pr-10 md:pr-20 ml-auto text-right">
-                        <h2 className="text-4xl md:text-6xl font-serif text-white/90 mb-6">Roasted for Depth.<br /><span className="italic text-white/60">Ground for Flavor.</span></h2>
+                        <h2 className="text-4xl md:text-6xl font-serif text-white/90 mb-6">Grown with Care.<br /><span className="italic text-white/60">Shared with Purpose.</span></h2>
                         <p className="text-lg md:text-xl text-white/80 font-sans leading-relaxed">
-                            precision roasting unlocks hidden notes of chocolate and citrus. Perfectly ground to extract every ounce of soul.
+                            Every bean represents the dedication of farming families.
+Through fair practices and collective support, we ensure their work is valued and their future is secure.
                         </p>
                     </div>
                 </ScrollOverlay>
 
                 <ScrollOverlay start={0.80} end={0.98} progress={scrollYProgress}>
                     <div className="text-center">
-                        <h2 className="text-5xl md:text-7xl font-serif text-white/90 mb-8">Made for the Homies.</h2>
-                        <button className="pointer-events-auto px-8 py-4 bg-white text-[#00735C] font-sans font-bold tracking-widest uppercase hover:bg-white/90 transition-colors rounded-full">
+                        <h2 className="text-5xl md:text-7xl font-serif text-white/90 mb-8">Made for the Farmers.</h2>
+                        {/* <button className="pointer-events-auto px-8 py-4 bg-white text-[#00735C] font-sans font-bold tracking-widest uppercase hover:bg-white/90 transition-colors rounded-full">
                             Order Now
-                        </button>
+                        </button> */}
                     </div>
                 </ScrollOverlay>
 

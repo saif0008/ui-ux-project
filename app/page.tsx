@@ -32,10 +32,10 @@ export default function Home() {
       </AnimatePresence>
 
       <CoffeeScroll />
-      <Philosophy />
+      {/* <Philosophy />
       <OriginStory />
       <ProductCarousel />
-      <ShopGrid />
+      <ShopGrid /> */}
 
       {/* Footer / Contact Section (Below the scroll area) */}
       <section className="relative z-10 bg-[#002b22] py-24 text-center text-white/80">

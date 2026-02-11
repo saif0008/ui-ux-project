@@ -40,7 +40,7 @@ export default function RootLayout({
         <SmoothScroll>
           <GrainOverlay />
           <Navbar />
-          <CartSidebar />
+        
           {children}
         </SmoothScroll>
       </body>
